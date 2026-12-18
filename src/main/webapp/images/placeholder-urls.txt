@@ -1,0 +1,26 @@
+/* Placeholder images for testing - 400x400 pixels */
+
+/* Kitchen Category */
+https://via.placeholder.com/400x400/3498db/ffffff?text=Samsung+French+Door+Refrigerator
+https://via.placeholder.com/400x400/e74c3c/ffffff?text=LG+Microwave+Oven+32L
+https://via.placeholder.com/400x400/27ae60/ffffff?text=Bosch+Built-in+Dishwasher
+
+/* Laundry Category */
+https://via.placeholder.com/400x400/9b59b6/ffffff?text=Whirlpool+Front+Load+Washer
+https://via.placeholder.com/400x400/f39c12/ffffff?text=Samsung+Top+Load+Washer
+https://via.placeholder.com/400x400/1abc9c/ffffff?text=LG+Dryer+Machine
+
+/* Cooling Category */
+https://via.placeholder.com/400x400/34495e/ffffff?text=Daikin+Split+AC+1.5+Ton
+https://via.placeholder.com/400x400/2c3e50/ffffff?text=Blue+Star+Window+AC
+https://via.placeholder.com/400x400/16a085/ffffff?text=Voltas+Tower+Fan
+
+/* Cleaning Category */
+https://via.placeholder.com/400x400/8e44ad/ffffff?text=Dyson+Vacuum+Cleaner
+https://via.placeholder.com/400x400/d35400/ffffff?text=Eureka+Forbes+Wet+Dry+Vacuum
+https://via.placeholder.com/400x400/c0392b/ffffff?text=Black+Decker+Steam+Mop
+
+/* Entertainment Category */
+https://via.placeholder.com/400x400/2980b9/ffffff?text=Sony+55+inch+Smart+TV
+https://via.placeholder.com/400x400/7f8c8d/ffffff?text=LG+Sound+Bar
+https://via.placeholder.com/400x400/95a5a6/ffffff?text=Samsung+Home+Theater

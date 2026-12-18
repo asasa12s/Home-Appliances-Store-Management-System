@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE urlrewrite PUBLIC "-//tuckey.org//DTD UrlRewrite 4.0//EN"
+        "http://www.tuckey.org/res/dtds/urlrewrite4.0.dtd">
+
+<urlrewrite>
+    <!-- Handle root URL -->
+    <rule>
+        <from>^/$</from>
+        <to>/index.jsp</to>
+    </rule>
+    
+    <!-- Remove .jsp extension from URLs -->
+    <rule>
+        <from>^/([^/]+)/?$</from>
+        <to>/$1.jsp</to>
+        <condition type="request-filename" operator="notfile"/>
+        <condition name="request-uri" operator="notequal">^.*\.(css|js|png|jpg|jpeg|gif|ico|pdf|zip|tar|gz)$</condition>
+    </rule>
+</urlrewrite>
