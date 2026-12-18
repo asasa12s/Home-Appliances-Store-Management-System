@@ -43,3 +43,8 @@ Bachelor's students and developers are welcome to explore, download, modify, and
 
 ## Disclaimer
 This is an academic-level project intended for learning and experimentation. Further improvements, testing, and security enhancements may be required before production use.
+
+## Screenshots
+
+### Home Page
+![Home Page](Screenshots/home-page.png)
